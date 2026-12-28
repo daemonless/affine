@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T23:39:08Z",
+  "generated": "2026-12-28T18:03:46Z",
   "image": "affine",
   "tags": {
     "latest": {
       "app_version": "v0.27.5",
       "arch": "amd64",
-      "generated": "2026-12-26T23:38:05Z",
+      "generated": "2026-12-28T18:02:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -380,7 +380,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
