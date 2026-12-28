@@ -11,7 +11,7 @@ name: affine
 x-daemonless:
   title: "AFFiNE"
   icon: ":simple-affine:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "AFFiNE is an open-source, privacy-first, local-first knowledge management and collaboration tool."
   upstream_url: "https://github.com/toeverything/AFFiNE"
   web_url: "https://affine.pro/"
@@ -49,8 +49,10 @@ x-daemonless:
         volumes:
           db_data: /var/lib/postgresql/data
 
+  notes: |
+    PostgreSQL requires `allow.sysvipc` (included in `compose.yaml` and `postgres-template.conf`). The Podman stack uses `network_mode: host`, so all services communicate over `localhost` and only port `3010` needs to be exposed externally.
+
   docs:
-    manual: true
     env:
       DB_DATA_LOCATION: "Path to store PostgreSQL data files"
       AFFINE_DATA_LOCATION: "Path to store AFFiNE config and uploads"
